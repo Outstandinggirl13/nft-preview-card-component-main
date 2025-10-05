@@ -21,7 +21,7 @@ body {
     font-family: "Outfit", sans-serif;
     color: var(--blue-500);
     font-weight: 300;
-    font-size: 18px;
+    font-size: 1.125rem;
 }
 
 .section__cards {
@@ -38,21 +38,21 @@ body {
     width: min-content;
 }
 
-.container {
+.card__nft-component__container {
     position: relative;
-    width: 100%;
-    max-width: 302px;
-    margin: 24px 0;
+    margin: 1.5rem 0;
     border-radius: 8px;
     overflow: hidden;
 }
 
 .card__nft-component__img {
-    height: 302px;
-    width: 302px;
+    height: 18.875rem;
+    width: 18.875rem;
+    object-fit: cover;
+    display: block;
 }
 
-.overlay {
+.card__nft-component__overlay {
     position: absolute;
     top: 0;
     left: 0;
@@ -63,23 +63,20 @@ body {
     background-color: rgba(0, 255, 247, 0.5);
 }
 
-.container:hover .overlay {
+.card__nft-component__container:hover .card__nft-component__overlay {
     opacity: 1;
 }
 
-.icon {
-    color: white;
-    /* font-size: 100px; */
+.card__nft-component__icon {
+    color: var(--white);
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    /* -ms-transform: translate(-50%, -50%); */
-    text-align: center;
 }
 
 .card__nft-component {
-    padding: 0 24px;
+    padding: 0 1.5rem;
 }
 
 a {
@@ -87,17 +84,18 @@ a {
     text-decoration: none;
 }
 
-a:hover {
+a:hover,
+a:active {
     color: var(--cyan-400);
 }
 
 .nft-component__content a {
     font-weight: 700;
-    font-size: 22px;
+    font-size: 1.375rem;
 }
 
 .nft-component__content p {
-    margin: 18px 0 22px;
+    margin: 1.125rem 0 1.375rem;
 }
 
 .nft-component__pricing,
@@ -107,8 +105,8 @@ a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 7px;
-    font-size: 16px;
+    gap: 0.5rem;
+    font-size: 1rem;
 }
 
 .nft-component__pricing {
@@ -124,18 +122,18 @@ hr {
     border: none;
     height: 1px;
     background-color: var(--blue-800);
-    margin: 22px 0 16px;
+    margin: 1.375rem 0 1rem;
 }
 
 .nft-component__author {
     justify-content: left;
-    gap: 15px;
-    margin: 24px 0 32px;
+    gap: 1rem;
+    margin: 1.5rem 0 2rem;
 }
 
 .nft-component__author img{
-    height: 34px;
-    width: 34px;
+    height: 2.125rem;
+    width: 2.125rem;
     border: 1px solid var(--white);
     border-radius: 50%;
 }
@@ -145,9 +143,30 @@ hr {
     position: absolute;
     bottom: 0;
     width: 100%;
-    padding: 16px;
+    padding: 1rem;
 }
 
 .attribution a { 
     color: hsl(228, 45%, 44%); 
+}
+
+@media (max-width: 375px) {
+    .card__nft-component__img {
+        height: 17.375rem;
+        width: 17.375rem;
+    }
+
+    .nft-component__content p {
+        margin: 0.75rem 0 0.875rem;
+        letter-spacing: -0.05em;
+    }
+
+    .nft-component__pricing,
+    .nft-component__author {
+        letter-spacing: -0.02em;
+    }
+
+    hr {
+        margin: 1rem 0 1rem;
+    }
 }
