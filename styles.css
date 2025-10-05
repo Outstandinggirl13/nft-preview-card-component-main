@@ -38,12 +38,44 @@ body {
     width: min-content;
 }
 
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 302px;
+    margin: 24px 0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
 .card__nft-component__img {
     height: 302px;
     width: 302px;
-    display: block;
-    margin: 24px 0;
-    border-radius: 8px;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    opacity: 0;
+    transition: .3s ease;
+    background-color: rgba(0, 255, 247, 0.5);
+}
+
+.container:hover .overlay {
+    opacity: 1;
+}
+
+.icon {
+    color: white;
+    /* font-size: 100px; */
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* -ms-transform: translate(-50%, -50%); */
+    text-align: center;
 }
 
 .card__nft-component {
