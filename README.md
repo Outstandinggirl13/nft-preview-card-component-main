@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [NFT Preview Card – Hover Overlay and Flexbox Layout](https://www.frontendmentor.io/solutions/nft-preview-card-hover-overlay-and-flexbox-layout-qnxjPb79hW)
+- Live Site URL: [GitHub Pages](https://outstandinggirl13.github.io/nft-preview-card-component-main/)
 
 ## My process
 
